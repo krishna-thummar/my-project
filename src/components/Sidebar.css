@@ -1,0 +1,15 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 20px;
+  background: #111827;
+  color: #fff;
+}
+.logo { font-size:18px; font-weight:800; margin-bottom:50px; }
+.sidebar nav ul { list-style:none; padding:0; margin:0; }
+.sidebar nav ul li { margin-bottom:19px; }
+.sidebar nav ul li a { color:#e5e7eb; text-decoration:none; font-size:16px; }
+.logout-btn { width:100%; padding:10px; border-radius:6px; border:none; background:#ef4444; color:#fff; }
